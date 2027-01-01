@@ -1,0 +1,18 @@
+name = "RFCoils"
+uuid = "cf83c243-5cb1-4700-ad3a-9443364e2c95"
+version = "0.1.0"
+authors = ["gijlag "]
+
+[deps]
+BlockArrays = "8e7c35d0-a365-5155-bbbb-fb81a777f24e"
+HCubature = "19dc6840-f33b-545b-b366-655c7e3ffd49"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[compat]
+BlockArrays = "1.11.0"
+HCubature = "1.8.0"
+LinearAlgebra = "1.13.0"
+SpecialFunctions = "2.9.2"
+StaticArrays = "1.9.27"
